@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Akhil Kilanda — Nigga at Wakanda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Syne:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #f7f4ee;
+      --ink: #1c1a16;
+      --muted: #8a8278;
+      --rule: #e0dbd2;
+      --accent: #7c3aed;
+      --accent2: #a855f7;
+    }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Syne', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+    }
+    .container { max-width: 700px; margin: 0 auto; padding: 0 2rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* HERO */
+    header {
+      padding: 8rem 0 6rem;
+      position: relative;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 2rem;
+      opacity: 0;
+      animation: fadeUp 0.6s 0.1s forwards;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      font-weight: 700;
+      line-height: 1.05;
+      margin-bottom: 1rem;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.2s forwards;
+    }
+    .title {
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.35s forwards;
+    }
+    .tagline {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 480px;
+      opacity: 0;
+      animation: fadeUp 0.7s 0.5s forwards;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 5rem 0;
+      border-top: 1px solid var(--rule);
+    }
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      margin-bottom: 2rem;
+    }
+
+    /* BIO */
+    .bio p {
+      font-size: 1rem;
+      color: #3d3932;
+      margin-bottom: 1.2rem;
+    }
+
+    /* TIMELINE */
+    .timeline { display: flex; flex-direction: column; gap: 2.8rem; }
+    .entry { display: grid; grid-template-columns: 110px 1fr; gap: 2rem; }
+    .entry-year {
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding-top: 0.2rem;
+    }
+    .entry-role { font-size: 1rem; font-weight: 500; margin-bottom: 0.15rem; }
+    .entry-co {
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .entry-desc { font-size: 0.88rem; color: var(--muted); }
+
+    /* FOOTER */
+    footer {
+      padding: 3rem 0;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 520px) {
+      .entry { grid-template-columns: 1fr; gap: 0.4rem; }
+      footer { flex-direction: column; gap: 0.8rem; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <span class="badge">Open to Naps</span>
+    <h1>Akhil Kilanda</h1>
+    <p class="title">Nigga at Wakanda</p>
+    <p class="tagline">"Mastering the one skill that matters — and doing it three times a day."</p>
+  </header>
+
+  <section>
+    <h2>Bio</h2>
+    <div class="bio">
+      <p>Akhil Kilanda is a Nigga at Wakanda who has truly mastered the art of doing one thing exceptionally well — and then doing it again, and again.</p>
+      <p>He's slept his way to the top, the middle, and back to the top. Whether it's a power nap, a full eight hours, or an ambitious afternoon session, Akhil brings the same unmatched dedication to every horizontal opportunity. Wakanda has never seen commitment like this.</p>
+      <p>At his core, Akhil believes that rest isn't laziness — it's strategy. He's always working at the edge of consciousness, dreaming up the next big nap.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="entry">
+        <span class="entry-year">2023 – Present</span>
+        <div>
+          <div class="entry-role">Chief Nap Officer</div>
+          <div class="entry-co">Wakanda HQ</div>
+          <div class="entry-desc">Pioneered the 3-nap-a-day framework. Reduced alertness by 94%. Recognised as Wakanda's most horizontal employee three years running.</div>
+        </div>
+      </div>
+      <div class="entry">
+        <span class="entry-year">2021 – 2023</span>
+        <div>
+          <div class="entry-role">Senior Sleep Strategist</div>
+          <div class="entry-co">Duvet Labs</div>
+          <div class="entry-desc">Led cross-functional snoozing initiatives. Delivered six-figure pillow ROI. Consistently exceeded unconsciousness targets by Q2.</div>
+        </div>
+      </div>
+      <div class="entry">
+        <span class="entry-year">2019 – 2021</span>
+        <div>
+          <div class="entry-role">Nap Analyst</div>
+          <div class="entry-co">ZzzZone Inc.</div>
+          <div class="entry-desc">Conducted in-depth research on optimal nap durations. Published zero papers. Took 47 naps in the process. Considered a success.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="yr"></span> Akhil Kilanda</span>
+    <a href="https://github.com/akhilkilanda" target="_blank">github.com/akhilkilanda →</a>
+  </footer>
+
+</div>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
